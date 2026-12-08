@@ -29,16 +29,9 @@ jobs:
               browser = p.chromium.launch()
               page = browser.new_page()
               page.goto('https://cleaninsights.streamlit.app')
-<<<<<<< HEAD
               page.wait_for_timeout(60000)
               if page.get_by_text('Yes, get this app back up').is_visible():
                   page.get_by_text('Yes, get this app back up').click()
-=======
-              page.wait_for_timeout(15000)
-              button = page.get_by_text('Yes, get this app back up')
-              if button.is_visible():
-                  button.click()
->>>>>>> dabcf8e919344752ae20dad7967e5b831f659342
                   print('Clicked the button!')
               browser.close()
           EOF
